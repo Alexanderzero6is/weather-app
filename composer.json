@@ -1,0 +1,17 @@
+{
+    "name": "alexander/weather-app",
+    "description": "Php application",
+    "require": {
+        "guzzlehttp/guzzle": "^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Alexander\\WeatherApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "b"
+        }
+    ]
+}
